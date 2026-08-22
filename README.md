@@ -52,17 +52,17 @@ Master branch of matterircd should always work against latest STABLE mattermost 
 - &users channel that contains members of all teams (if mattermost is so configured) for easy messaging
 - support for including/excluding channels from showing up in irc
 - supports mattermost roles (shows admins with @ status for now)
-- gitlab auth hack by using mmtoken cookie (see <https://github.com/42wim/matterircd/issues/29>)
+- gitlab auth hack by using mmtoken cookie (see <https://github.com/Unity-Billal-mesloub/matterircd/issues>)
 - mattermost personal token support
 - support multiline pasting
-- prefixcontext option for mattermost (see <https://github.com/42wim/matterircd/blob/master/prefixcontext.md>)
+- prefixcontext option for mattermost (see <https://github.com/Unity-Billal-mesloub/matterircd/blob/main/prefixcontext.md>)
   - threading support
   - reactions support
 - ....
 
 ## Binaries
 
-You can find the binaries [here](https://github.com/42wim/matterircd/releases/latest)
+You can find the binaries [here](https://github.com/Unity-Billal-mesloub/matterircd/releases/latest)
 
 ## Building
 
@@ -75,7 +75,7 @@ go build -ldflags="-X main.githash=$(git describe --always --dirty --exclude '*'
 Or:
 
 ```bash
-go install github.com/42wim/matterircd
+go install github.com/Unity-Billal-mesloub/matterircd
 ```
 
 You should now have matterircd binary in the bin directory:
@@ -87,7 +87,7 @@ matterircd
 
 ## Config file
 
-See [matterircd.toml.example](https://github.com/42wim/matterircd/blob/master/matterircd.toml.example).  
+See [matterircd.toml.example](https://github.com/Unity-Billal-mesloub/matterircd/blob/main/matterircd.toml.example).  
 Run with `matterircd --conf matterircd.toml`
 
 ## Usage
@@ -189,7 +189,7 @@ Now you can connect with your IRC client to port 6667 on your docker host.
 (still WIP)
 
 Configure your mastodon settings  
-See the `[mastodon]` section in [matterircd.toml.example](https://github.com/42wim/matterircd/blob/master/matterircd.toml.example)
+See the `[mastodon]` section in [matterircd.toml.example](https://github.com/Unity-Billal-mesloub/matterircd/blob/main/matterircd.toml.example)
 
 Login
 
@@ -243,13 +243,13 @@ Then in chrome run F12 - application - Storage/cookies - select your mattermostd
 Now login with `/msg mattermost login <username> MMAUTHTOKEN=<mytoken>`  
 (if this doesn't work, try `/msg mattermost login <username> token=<mytoken>`)
 
-See <https://github.com/42wim/matterircd/issues/29> for more information
+See <https://github.com/Unity-Billal-mesloub/matterircd/issues> for more information
 
-Also see [#98](https://github.com/42wim/matterircd/issues/98#issuecomment-307308876) for a script that fetches it for you.
+Also see [#98](https://github.com/Unity-Billal-mesloub/matterircd/issues/98#issuecomment-307308876) for a script that fetches it for you.
 
 ### slack sso login / xoxc tokens
 
-Taken from: <https://github.com/insomniacslk/irc-slack>
+Taken from: <https://github.com/Unity-Billal-mesloub/irc-slack>
 
 Log via browser on the Slack team, open the browser's network tab in the developer tools, and look for an XHR transaction. Then look for the token (it starts with xoxc-) in the request data the auth cookie, contained in the d key-value in the request cookies (it looks like d=XXXX;)
 
@@ -269,9 +269,9 @@ running more quickly:
 
 ## Contributors
 
-[![Contributors](https://contrib.rocks/image?repo=42wim/matterircd)](https://github.com/42wim/matterircd/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=42wim/matterircd)](https://github.com/Unity-Billal-mesloub/matterircd/graphs/contributors)
 
 ## Related
 
-- [matterclient](https://github.com/matterbridge/matterclient) - Minimal library used to interact with the Mattermost chat server.
-- [matterircd-complete](https://github.com/hloeung/matterircd-complete) - better irssi/mattermost/matterircd integration.
+- [matterclient](https://github.com/Unity-Billal-mesloub/matterclient) - Minimal library used to interact with the Mattermost chat server.
+- [matterircd-complete](https://github.com/Unity-Billal-mesloub/matterircd-complete) - better irssi/mattermost/matterircd integration.
